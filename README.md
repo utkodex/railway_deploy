@@ -1,11 +1,12 @@
-# Railway Streamlit Deploy
+# Railway Flask Deploy
 
-This project is a simple Streamlit application designed for deployment on [Railway](https://railway.app/).
+This project is a Flask application designed for deployment on [Railway](https://railway.app/).
 
 ## Features
 - **hello.py**: A standalone script that returns "Hello".
-- **app.py**: A premium Streamlit interface that executes `hello.py` via a button click.
-- **Railway Ready**: Includes `Procfile` and `requirements.txt`.
+- **main.py**: A Flask backend that handles requests.
+- **Premium UI**: A sleek, modern frontend built with HTML/CSS and AJAX.
+- **Railway Ready**: Includes `Procfile` (Gunicorn) and `requirements.txt`.
 
 ## Local Setup
 1. Install dependencies:
@@ -14,11 +15,11 @@ This project is a simple Streamlit application designed for deployment on [Railw
    ```
 2. Run the app:
    ```bash
-   streamlit run app.py
+   python main.py
    ```
 
 ## Railway Deployment
 1. Push this repository to GitHub.
 2. Connect your GitHub repo to Railway.
-3. Railway will automatically detect the `Procfile` and deploy the app.
+3. Railway will automatically detect the `Procfile` and deploy the Flask app using Gunicorn.
 Test Railway deploy
